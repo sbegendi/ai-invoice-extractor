@@ -1,3 +1,4 @@
-Export the workflow from n8n (Workflow menu → Download) and save it here as `workflow.json`.
-n8n exports credential names/IDs only, not secrets — still search the file for `sk-ant`,
-`service_role` and `eyJ` before committing.
+`workflow.json` is the exported n8n workflow (Form Trigger → Extract from File → HTTP Request to Claude → Code → Supabase).
+
+To use it: n8n → Workflows → Import from File, then attach your own **Anthropic** and **Supabase** credentials
+to the HTTP Request and "Create a row" nodes. No keys are stored in this file.
